@@ -11,14 +11,14 @@ This module add the ability to manage ACL in admin panel per Retailer Shop.
 | 1.1.x | 2.4.6 and later (tested up to 2.4.9) | 1.0.0 and later (tested up to 4.0) | 8.1 to 8.5, as supported by the platform |
 | 1.0.x, from 1.0.2 | 2.4.4 and 2.4.5 | not available | 8.1 |
 
-Releases up to 1.0.1 are not covered by this table: they declared no PHP requirement and any `magento/framework` version, and their method signatures use native `mixed` or union types, which the code generator of Magento 2.4.4 and 2.4.5 rejects (`setup:di:compile` fails).
+Releases up to 1.0.1 are not covered by this table: they go with the 1.2.x line of `smile/module-retailer`, and declared no PHP requirement and any `magento/framework` version.
 
 ### Requirements
 
 The module requires :
 
-- [Retailer](https://github.com/Smile-SA/magento2-module-retailer) > 1.2.5
-- [Offer](https://github.com/Smile-SA/magento2-module-offer) > 1.3.*
+- [Retailer](https://github.com/Smile-SA/magento2-module-retailer) >= 2.0.*
+- [Retailer Offer](https://github.com/Smile-SA/magento2-module-retailer-offer) >= 2.0.*
 
 ### How to use
 
