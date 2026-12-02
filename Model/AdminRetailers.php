@@ -1,5 +1,18 @@
 <?php
 
+/**
+ * DISCLAIMER
+ *
+ * Do not edit or add to this file if you wish to upgrade this module to newer
+ * versions in the future.
+ *
+ * @category  Smile
+ * @package   Smile\RetailerAdmin
+ * @author    Florent Maissiat <florent.maissiat@smile.eu>
+ * @copyright 2019 Smile
+ * @license   Open Software License ("OSL") v. 3.0
+ */
+
 declare(strict_types=1);
 
 namespace Smile\RetailerAdmin\Model;
@@ -18,6 +31,8 @@ use function is_string;
  * Retailers allowed for the current admin user.
  *
  * @SuppressWarnings(PHPMD.CookieAndSessionMisuse)
+ *
+ * @package Smile\RetailerAdmin\Model
  */
 class AdminRetailers implements AdminRetailersInterface
 {

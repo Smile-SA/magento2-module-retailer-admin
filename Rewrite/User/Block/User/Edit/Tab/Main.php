@@ -1,5 +1,19 @@
 <?php
 
+/**
+ * DISCLAIMER
+ *
+ * Do not edit or add to this file if you wish to upgrade this module to newer
+ * versions in the future.
+ *
+ * @category  Smile
+ * @package   Smile\RetailerAdmin
+ * @author    Florent Maissiat <florent.maissiat@smile.eu>
+ * @author    Fanny DECLERCK <fadec@smile.fr>
+ * @copyright 2019 Smile
+ * @license   Open Software License ("OSL") v. 3.0
+ */
+
 declare(strict_types=1);
 
 namespace Smile\RetailerAdmin\Rewrite\User\Block\User\Edit\Tab;
@@ -15,6 +29,11 @@ use Magento\Framework\Registry;
 use Smile\Retailer\Api\Data\RetailerInterface;
 use Smile\Retailer\Api\RetailerRepositoryInterface;
 
+/**
+ * Class Main
+ *
+ * @package Smile\RetailerAdmin\Rewrite\User\Block\User\Edit\Tab
+ */
 class Main extends \Magento\User\Block\User\Edit\Tab\Main
 {
     /**
