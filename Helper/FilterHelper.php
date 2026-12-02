@@ -1,5 +1,20 @@
 <?php
 
+/**
+ * DISCLAIMER
+ *
+ * Do not edit or add to this file if you wish to upgrade this module to newer
+ * versions in the future.
+ *
+ * Helper class.
+ *
+ * @category  Smile
+ * @package   Smile\RetailerAdmin
+ * @author    Florent Maissiat <florent.maissiat@smile.eu>
+ * @copyright 2019 Smile
+ * @license   OSL-3.0 https://opensource.org/licenses/OSL-3.0
+ */
+
 declare(strict_types=1);
 
 namespace Smile\RetailerAdmin\Helper;
@@ -9,6 +24,11 @@ use Magento\Framework\EntityManager\MetadataPool;
 use Smile\Retailer\Api\Data\RetailerInterface;
 use Smile\RetailerAdmin\Api\AdminRetailersInterface;
 
+/**
+ * Class FilterHelper
+ *
+ * @package Smile\RetailerAdmin\Helper
+ */
 class FilterHelper
 {
     /**
