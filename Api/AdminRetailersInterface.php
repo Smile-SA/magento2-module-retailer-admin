@@ -1,5 +1,18 @@
 <?php
 
+/**
+ * DISCLAIMER
+ *
+ * Do not edit or add to this file if you wish to upgrade this module to newer
+ * versions in the future.
+ *
+ * @category  Smile
+ * @package   Smile\RetailerAdmin
+ * @author    Florent Maissiat <florent.maissiat@smile.eu>
+ * @copyright 2019 Smile
+ * @license   Open Software License ("OSL") v. 3.0
+ */
+
 declare(strict_types=1);
 
 namespace Smile\RetailerAdmin\Api;
@@ -8,6 +21,8 @@ use Smile\Retailer\Api\Data\RetailerInterface;
 
 /**
  * Interface AdminRetailersInterface
+ *
+ * @package Smile\RetailerAdmin\Api
  */
 interface AdminRetailersInterface
 {
