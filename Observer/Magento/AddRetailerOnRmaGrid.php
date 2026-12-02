@@ -1,5 +1,20 @@
 <?php
 
+/**
+ * DISCLAIMER
+ *
+ * Do not edit or add to this file if you wish to upgrade this module to newer
+ * versions in the future.
+ *
+ * Add the seller id information on RMA grid.
+ *
+ * @category  Smile
+ * @package   Smile\RetailerAdmin
+ * @author    Florent Maissiat <florent.maissiat@smile.eu>
+ * @copyright 2019 Smile
+ * @license   OSL-3.0 https://opensource.org/licenses/OSL-3.0
+ */
+
 declare(strict_types=1);
 
 namespace Smile\RetailerAdmin\Observer\Magento;
@@ -10,6 +25,11 @@ use Magento\Framework\Event\ObserverInterface;
 use Magento\Rma\Model\Grid;
 use Magento\Sales\Api\OrderRepositoryInterface;
 
+/**
+ * Class AddRetailerOnRmaGrid
+ *
+ * @package Smile\RetailerAdmin\Observer\Magento
+ */
 class AddRetailerOnRmaGrid implements ObserverInterface
 {
     /**

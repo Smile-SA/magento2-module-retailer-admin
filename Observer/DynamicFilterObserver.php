@@ -1,5 +1,17 @@
 <?php
 
+/**
+ * DISCLAIMER
+ *
+ * Do not edit or add to this file if you wish to upgrade this module to newer
+ * versions in the future.
+ *
+ * @category  Smile
+ * @package   Smile\RetailerAdmin
+ * @author    Florent Maissiat <florent.maissiat@smile.eu>
+ * @copyright 2019 Smile
+ */
+
 declare(strict_types=1);
 
 namespace Smile\RetailerAdmin\Observer;
@@ -8,6 +20,11 @@ use Magento\Framework\Event\Observer;
 use Magento\Framework\Event\ObserverInterface;
 use Smile\RetailerAdmin\Helper\FilterHelper;
 
+/**
+ * Class DynamicFilterObserver
+ *
+ * @package Smile\RetailerAdmin\Observer
+ */
 class DynamicFilterObserver implements ObserverInterface
 {
     /**
